@@ -1,7 +1,7 @@
 ![Aarya Vashishth · Structural bioinformatics and AI-driven drug discovery](assets/research-header.svg)
 
-**MSc Bioinformatics, University of Edinburgh (2025–2026)**  
-Seeking PhD and research roles in computational structural biology and AI-driven drug discovery.
+                        **MSc Bioinformatics, University of Edinburgh (2025–2026)**  
+          Seeking PhD and research roles in computational structural biology and AI-driven drug discovery.
 
 [LinkedIn](https://www.linkedin.com/in/aarya-vashishth-269930237/) · [Email](mailto:aaryavashishth@gmail.com) · [Science writing](https://abioinformatics.blogspot.com/)
 
