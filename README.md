@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/research-header.svg" alt="Aarya Vashishth · Structural bioinformatics and AI-driven drug discovery" width="760">
   <p>
-    <strong>MSc Bioinformatics · University of Edinburgh</strong><br>
+    <strong>MSc Bioinformatics · University of Edinburgh · 2025–2026</strong><br>
     Seeking PhD and research roles in computational structural biology and AI-driven drug discovery
   </p>
   <p>
@@ -25,7 +25,7 @@ I designed a workflow to prioritise fragments against the flexible TDP-43 RNA-re
 
 **Repository outputs** · [Project code](https://github.com/aaryavashishth-beep/Masters) · [Fragment ranking](https://github.com/aaryavashishth-beep/Masters/blob/main/phase2_2/phase2_top50_overall.csv) · [SHAP summary](https://github.com/aaryavashishth-beep/Masters/blob/main/phase4/shap_results/shap_summary_top_compounds.csv)
 
-The linked files document computational screening and interpretation. Experimental binding remains to be established.
+The linked files are repository outputs. The final dissertation counts have yet to be reconciled with these files. Experimental binding remains to be established.
 
 ### Molecular bioactivity modelling
 
@@ -46,5 +46,5 @@ I built a Python prototype that queries ChEMBL, computes six RDKit descriptors, 
 ## Publications and writing
 
 - **First author, 2024** · [TDP-43: A Common Thread in Neurodegeneration and Cancer (Review)](https://scholarlist.org/researcher/0009-0000-4867-0140)
-- **Co-author, 2024** · [Molecular mechanics study of S-COMT and secondary plant metabolites](https://doi.org/10.1016/j.jics.2024.101391)
+- **Co-author, 2024** · [Molecular Mechanics Demonstrate S-COMT as promising therapeutic receptor when analyzed with secondary plant metabolites](https://doi.org/10.1016/j.jics.2024.101391)
 - **Science writing** · [A’s Bioinformatic World](https://abioinformatics.blogspot.com/)
