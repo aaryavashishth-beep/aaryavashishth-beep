@@ -2,7 +2,7 @@
   <img src="assets/research-header.svg" alt="Aarya Vashishth · Structural bioinformatics and AI-driven drug discovery" width="760">
   <p>
     <strong>MSc Bioinformatics · University of Edinburgh</strong><br>
-    Seeking PhD and research roles in computational structural biology
+    Seeking PhD and research roles in computational structural biology and AI-driven drug discovery
   </p>
   <p>
     <a href="https://www.linkedin.com/in/aarya-vashishth-269930237/">LinkedIn</a>
@@ -17,13 +17,15 @@
 
 ## Selected research
 
-### Fragment-based design for TDP-43
+### AI-Enhanced Ab initio Fragment-Based Design of Synthesizable TDP-43 Binders
 
 *MSc dissertation researcher · University of Edinburgh · May–Aug 2026*
 
 I designed a workflow to prioritise fragments against the flexible TDP-43 RNA-recognition domains. I selected receptor conformers, ran ensemble docking, used ProLIF to examine contacts, and combined reaction-constrained elaboration with SCORCH 2.0 rescoring.
 
-**Evidence** · [Repository](https://github.com/aaryavashishth-beep/Masters) · [Ranked fragments](https://github.com/aaryavashishth-beep/Masters/blob/main/phase2_2/phase2_top50_overall.csv) · [SHAP summary](https://github.com/aaryavashishth-beep/Masters/blob/main/phase4/shap_results/shap_summary_top_compounds.csv)
+**Repository outputs** · [Project code](https://github.com/aaryavashishth-beep/Masters) · [Fragment ranking](https://github.com/aaryavashishth-beep/Masters/blob/main/phase2_2/phase2_top50_overall.csv) · [SHAP summary](https://github.com/aaryavashishth-beep/Masters/blob/main/phase4/shap_results/shap_summary_top_compounds.csv)
+
+The linked files document computational screening and interpretation. Experimental binding remains to be established.
 
 ### Molecular bioactivity modelling
 
