@@ -21,9 +21,36 @@
 
 *MSc dissertation researcher · University of Edinburgh · May–Aug 2026*
 
+**Research question:** How can computational screening prioritise fragments for testing against a flexible protein surface?
+
 I designed a workflow to prioritise fragments against the flexible TDP-43 RNA-recognition domains. I selected receptor conformers, ran ensemble docking, used ProLIF to examine contacts, and combined reaction-constrained elaboration with SCORCH 2.0 rescoring.
 
-The dissertation used computational screening to prioritise candidates for experimental follow-up.
+**Limitations:** Computational ranks depend on the structures and scoring methods used. Experimental measurements are needed to establish binding and activity.
+
+<details>
+<summary>Illustrated workflow and runnable example</summary>
+
+This teaching example uses generic steps and invented ranks.
+
+```mermaid
+flowchart TD
+    A[Compare receptor structures] --> B[Score candidate poses]
+    B --> C[Compare ranks across structures]
+    C --> D[Prioritise candidates for testing]
+```
+
+Run with Python 3. The median rank gives a simple summary across structures.
+
+```python
+from statistics import median
+
+ranks = {'A': (1, 2, 3), 'B': (3, 1, 1), 'C': (2, 3, 2)}
+print(sorted(ranks, key=lambda candidate: (median(ranks[candidate]), candidate)))
+```
+
+Expected output: `['B', 'A', 'C']`. A and C tie on median rank, so the candidate ID breaks the tie.
+
+</details>
 
 ### Molecular bioactivity modelling
 
