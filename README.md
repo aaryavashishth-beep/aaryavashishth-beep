@@ -17,58 +17,28 @@
 
 ## Selected research
 
-### AI-Enhanced Ab initio Fragment-Based Design of Synthesizable TDP-43 Binders
+### MSc · Structure-based fragment design for TDP-43
 
-*MSc dissertation · University of Edinburgh · May–August 2026*
+*University of Edinburgh · May–August 2026*
 
-**Research question.** How can fragment-based screening prioritise candidates for a flexible RNA-binding surface on TDP-43?
+How do you prioritise fragments for a flexible RNA-binding surface? I used an ensemble of receptor conformations to compare docking poses and protein–ligand contacts. I then combined reaction-constrained fragment elaboration with SCORCH 2.0 rescoring to rank candidates for experimental follow-up.
 
-**My contribution.** I designed and ran a workflow that combined receptor ensemble docking, ProLIF interaction analysis, reaction-constrained fragment elaboration, and SCORCH 2.0 rescoring.
+**Skills demonstrated** · Ensemble docking · ProLIF interaction fingerprints · Fragment elaboration · Model interpretation with SHAP
 
-**Design decisions.** I used a receptor ensemble to account for binding-site flexibility and compared poses and contacts across conformations. I constrained fragment elaboration by reaction feasibility, then used rescoring to prioritise candidates for experimental follow-up.
+### BTech · Transcriptomic analysis of TDP-43 downregulation
 
-**Outcome and limitations.** The workflow produced a ranked set of candidates for follow-up. The rankings depend on the structures and scoring methods used. Binding and biological activity require experimental measurement.
+*Amity University Mumbai · 2025*  
+*Thesis: From RNA Binding to Pathogenesis: Unravelling the Multifaceted Roles of TARDBP Across Disease Spectra*
 
-<details>
-<summary>Optional teaching example · synthetic ranks</summary>
+What changes in gene expression after TDP-43 knockdown? I analysed RNA-seq data with DESeq2 and used functional enrichment to interpret the resulting expression changes.
 
-This teaching example uses generic steps and invented ranks.
+**Skills demonstrated** · RNA-seq analysis · R and DESeq2 · Differential expression · Functional enrichment
 
-```mermaid
-flowchart TD
-    A[Compare receptor structures] --> B[Score candidate poses]
-    B --> C[Compare ranks across structures]
-    C --> D[Prioritise candidates for testing]
-```
+### [Molecular bioactivity modelling](https://github.com/aaryavashishth-beep/Novel-Molecules-using-XGBoost)
 
-Run with Python 3. The median rank gives a simple summary across structures.
+I built an exploratory Python classifier using ChEMBL records and RDKit descriptors. Evaluation on held-out chemical scaffolds is pending.
 
-```python
-from statistics import median
-
-ranks = {'A': (1, 2, 3), 'B': (3, 1, 1), 'C': (2, 3, 2)}
-print(sorted(ranks, key=lambda candidate: (median(ranks[candidate]), candidate)))
-```
-
-Expected output: `['B', 'A', 'C']`. A and C tie on median rank, so the candidate ID breaks the tie.
-
-</details>
-
-### Molecular bioactivity modelling
-
-*Cheminformatics prototype*
-
-I built a Python prototype that queries ChEMBL, computes six RDKit descriptors, and trains an XGBoost classifier. Evaluation on held-out chemical scaffolds remains pending.
-
-**Evidence** · [Repository](https://github.com/aaryavashishth-beep/Novel-Molecules-using-XGBoost) · [Modelling code](https://github.com/aaryavashishth-beep/Novel-Molecules-using-XGBoost/blob/main/xgboost_dd_version_1)
-
-## Skills in practice
-
-| Skill | Where to see it |
-| :--- | :--- |
-| Ensemble docking and interaction analysis | Edinburgh MSc dissertation |
-| Molecular descriptors and classification | [RDKit, scikit-learn, and XGBoost prototype](https://github.com/aaryavashishth-beep/Novel-Molecules-using-XGBoost/blob/main/xgboost_dd_version_1) |
-| Model interpretation | Edinburgh MSc dissertation |
+**Skills demonstrated** · Python · RDKit · XGBoost · [Modelling code](https://github.com/aaryavashishth-beep/Novel-Molecules-using-XGBoost/blob/main/xgboost_dd_version_1)
 
 ## Publications and writing
 
