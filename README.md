@@ -23,9 +23,7 @@
 
 I designed a workflow to prioritise fragments against the flexible TDP-43 RNA-recognition domains. I selected receptor conformers, ran ensemble docking, used ProLIF to examine contacts, and combined reaction-constrained elaboration with SCORCH 2.0 rescoring.
 
-**Repository outputs** · [Project code](https://github.com/aaryavashishth-beep/Masters) · [Fragment ranking](https://github.com/aaryavashishth-beep/Masters/blob/main/phase2_2/phase2_top50_overall.csv) · [SHAP summary](https://github.com/aaryavashishth-beep/Masters/blob/main/phase4/shap_results/shap_summary_top_compounds.csv)
-
-The linked files are repository outputs. The final dissertation counts have yet to be reconciled with these files. Experimental binding remains to be established.
+The dissertation used computational screening to prioritise candidates for experimental follow-up.
 
 ### Molecular bioactivity modelling
 
@@ -39,9 +37,9 @@ I built a Python prototype that queries ChEMBL, computes six RDKit descriptors, 
 
 | Skill | Where to see it |
 | :--- | :--- |
-| Ensemble docking and interaction analysis | [Docking workflow](https://github.com/aaryavashishth-beep/Masters/blob/main/phase2/run_docking.py) · [ProLIF fingerprints](https://github.com/aaryavashishth-beep/Masters/blob/main/phase2_2/2_batch_prolif_analysis.py) |
+| Ensemble docking and interaction analysis | Edinburgh MSc dissertation |
 | Molecular descriptors and classification | [RDKit, scikit-learn, and XGBoost prototype](https://github.com/aaryavashishth-beep/Novel-Molecules-using-XGBoost/blob/main/xgboost_dd_version_1) |
-| Model interpretation | [SCORCH 2.0 and SHAP analysis](https://github.com/aaryavashishth-beep/Masters/blob/main/phase4/phase4_shap_pipeline.py) |
+| Model interpretation | Edinburgh MSc dissertation |
 
 ## Publications and writing
 
