@@ -11,13 +11,18 @@
     &nbsp;·&nbsp;
     <a href="https://abioinformatics.blogspot.com/">Science writing</a>
   </p>
+  <p>
+    <a href="#selected-research">Thesis research</a> &nbsp;·&nbsp;
+    <a href="#code-to-review">Public code</a> &nbsp;·&nbsp;
+    <a href="#publications-and-writing">Publications</a>
+  </p>
 </div>
 
 ---
 
 ## Research interests
 
-I’m interested in how machine-learning models for molecular discovery perform on unfamiliar chemistry, and how model interpretation can guide decisions about which predictions to test.
+**How well do molecular models generalise to unfamiliar chemistry?** I’m interested in combining structural evidence, model interpretation, and careful evaluation to decide which predictions warrant follow-up.
 
 ## Selected research
 
@@ -33,7 +38,11 @@ My thesis examined how gene expression changes after TDP-43 knockdown. I used R 
 
 ### [Molecular bioactivity modelling](https://github.com/aaryavashishth-beep/Novel-Molecules-using-XGBoost)
 
-I built a Python prototype that queries ChEMBL, computes RDKit descriptors, and trains an XGBoost classifier. The repository documents why mixed measurement types and a random row split limit the current evaluation. The next benchmark uses comparable IC50 measurements and holds out chemical scaffolds.
+I built a Python prototype that queries ChEMBL, computes RDKit descriptors, and trains an XGBoost classifier.
+
+**What you can inspect** · The data query, descriptor calculation, and training code.
+
+**What I would test next** · Whether the model generalises to unseen chemical scaffolds after restricting the dataset to comparable IC50 measurements. The current random split leaves that question open.
 
 [Read the code](https://github.com/aaryavashishth-beep/Novel-Molecules-using-XGBoost/blob/main/xgboost_dd_version_1) · [Read the evaluation plan](https://github.com/aaryavashishth-beep/Novel-Molecules-using-XGBoost#next-benchmark)
 
