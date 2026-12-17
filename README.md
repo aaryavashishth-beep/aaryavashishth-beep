@@ -19,16 +19,18 @@
 
 ### AI-Enhanced Ab initio Fragment-Based Design of Synthesizable TDP-43 Binders
 
-*MSc dissertation researcher · University of Edinburgh · May–Aug 2026*
+*MSc dissertation · University of Edinburgh · May–August 2026*
 
-**Research question:** How can computational screening prioritise fragments for testing against a flexible protein surface?
+**Research question.** How can fragment-based screening prioritise candidates for a flexible RNA-binding surface on TDP-43?
 
-I designed a workflow to prioritise fragments against the flexible TDP-43 RNA-recognition domains. I selected receptor conformers, ran ensemble docking, used ProLIF to examine contacts, and combined reaction-constrained elaboration with SCORCH 2.0 rescoring.
+**My contribution.** I designed and ran a workflow that combined receptor ensemble docking, ProLIF interaction analysis, reaction-constrained fragment elaboration, and SCORCH 2.0 rescoring.
 
-**Limitations:** Computational ranks depend on the structures and scoring methods used. Experimental measurements are needed to establish binding and activity.
+**Design decisions.** I used a receptor ensemble to account for binding-site flexibility and compared poses and contacts across conformations. I constrained fragment elaboration by reaction feasibility, then used rescoring to prioritise candidates for experimental follow-up.
+
+**Outcome and limitations.** The workflow produced a ranked set of candidates for follow-up. The rankings depend on the structures and scoring methods used. Binding and biological activity require experimental measurement.
 
 <details>
-<summary>Illustrated workflow and runnable example</summary>
+<summary>Optional teaching example · synthetic ranks</summary>
 
 This teaching example uses generic steps and invented ranks.
 
