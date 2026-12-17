@@ -2,7 +2,7 @@
   <img src="assets/research-header.svg" alt="Aarya Vashishth · Structural bioinformatics and AI-driven drug discovery" width="760">
   <p>
     <strong>MSc Bioinformatics · University of Edinburgh · 2025–2026</strong><br>
-    Seeking PhD and research roles in computational structural biology and AI-driven drug discovery
+    PhD interests · Machine learning for molecular discovery and computational structural biology
   </p>
   <p>
     <a href="https://www.linkedin.com/in/aarya-vashishth-269930237/">LinkedIn</a>
@@ -15,30 +15,27 @@
 
 ---
 
+## Research interests
+
+I’m interested in how machine-learning models for molecular discovery perform on unfamiliar chemistry, and how model interpretation can guide decisions about which predictions to test.
+
 ## Selected research
 
-### MSc · Structure-based fragment design for TDP-43
+### Edinburgh MSc · TDP-43 and fragment-based drug discovery
 
-*University of Edinburgh · May–August 2026*
+My dissertation asked how computational screening can help prioritise fragments for follow-up against a flexible protein surface. This work shaped my interest in how structural evidence and model predictions can inform the same decision.
 
-How do you prioritise fragments for a flexible RNA-binding surface? I used an ensemble of receptor conformations to compare docking poses and protein–ligand contacts. I then combined reaction-constrained fragment elaboration with SCORCH 2.0 rescoring to rank candidates for experimental follow-up.
+### Amity BTech · TDP-43 and gene expression
 
-**Skills demonstrated** · Ensemble docking · ProLIF interaction fingerprints · Fragment elaboration · Model interpretation with SHAP
+My thesis examined how gene expression changes after TDP-43 knockdown. I used R and DESeq2 for differential expression analysis and functional enrichment to interpret the affected gene sets.
 
-### BTech · Transcriptomic analysis of TDP-43 downregulation
-
-*Amity University Mumbai · 2025*  
-*Thesis: From RNA Binding to Pathogenesis: Unravelling the Multifaceted Roles of TARDBP Across Disease Spectra*
-
-What changes in gene expression after TDP-43 knockdown? I analysed RNA-seq data with DESeq2 and used functional enrichment to interpret the resulting expression changes.
-
-**Skills demonstrated** · RNA-seq analysis · R and DESeq2 · Differential expression · Functional enrichment
+## Code to review
 
 ### [Molecular bioactivity modelling](https://github.com/aaryavashishth-beep/Novel-Molecules-using-XGBoost)
 
-I built an exploratory Python classifier using ChEMBL records and RDKit descriptors. Evaluation on held-out chemical scaffolds is pending.
+I built a Python prototype that queries ChEMBL, computes RDKit descriptors, and trains an XGBoost classifier. The repository documents why mixed measurement types and a random row split limit the current evaluation. The next benchmark uses comparable IC50 measurements and holds out chemical scaffolds.
 
-**Skills demonstrated** · Python · RDKit · XGBoost · [Modelling code](https://github.com/aaryavashishth-beep/Novel-Molecules-using-XGBoost/blob/main/xgboost_dd_version_1)
+[Read the code](https://github.com/aaryavashishth-beep/Novel-Molecules-using-XGBoost/blob/main/xgboost_dd_version_1) · [Read the evaluation plan](https://github.com/aaryavashishth-beep/Novel-Molecules-using-XGBoost#next-benchmark)
 
 ## Publications and writing
 
